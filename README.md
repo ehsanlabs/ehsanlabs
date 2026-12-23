@@ -1,18 +1,87 @@
-# 💫 About Me:
-🔭 I’m currently working on AI and Machine Learning projects<br>👯 I’m looking to collaborate on AI and Python based projects<br>🤝 I’m looking for help with advanced Deep Learning models<br>🌱 I’m currently learning Machine Learning, Deep Learning and AI tools<br>💬 Ask me about Python, WordPress, Automation and AI tools<br>⚡ Fun fact: I like building practical AI tools that solve real-world problems
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg" />
+  <img alt="Muhammad Ehsan — contribution-square header" src="./assets/header-light.svg"  />
+</picture>
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <img alt="About, written as a git log" src="./assets/about-light.svg"  />
+</picture>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/tech_ehsan_ai) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/muhammad-ehsan-88b232340) [![TikTok](https://img.shields.io/badge/TikTok-%23000000.svg?logo=TikTok&logoColor=white)](https://tiktok.com/@tech_ehsan_ai) [![YouTube](https://img.shields.io/badge/YouTube-%23FF0000.svg?logo=YouTube&logoColor=white)](https://youtube.com/@@tech_ehsan_ai) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:m.ehsan.contact@gmail.com) 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/focus-dark.svg" />
+  <img alt="Current AI, deep learning and Python projects" src="./assets/focus-light.svg"  />
+</picture>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)  ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=for-the-badge&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Fonts](https://img.shields.io/badge/Adobe%20Fonts-000B1D.svg?style=for-the-badge&logo=Adobe%20Fonts&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![mlflow](https://img.shields.io/badge/mlflow-%23d9ead3.svg?style=for-the-badge&logo=numpy&logoColor=blue) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Testing-Library](https://img.shields.io/badge/-TestingLibrary-%23E33332?style=for-the-badge&logo=testing-library&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=ehsanlabs&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=ehsanlabs&theme=blue-green&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=ehsanlabs&theme=blue-green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <img alt="Stack, flipping in one tool at a time" src="./assets/stack-light.svg"  />
+</picture>
 
----
-[![](https://visitcount.itsvg.in/api?id=ehsanlabs&icon=0&color=0)](https://visitcount.itsvg.in)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg" />
+  <img alt="Commits, pull requests, issues, stars and repositories" src="./assets/stats-light.svg"  />
+</picture>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/languages-dark.svg" />
+  <img alt="Languages, one square for each percent of code" src="./assets/languages-light.svg"  />
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/streak-dark.svg" />
+  <img alt="A year of contributions and the longest streak" src="./assets/streak-light.svg"  />
+</picture>
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://github.com/ehsanlabs/brain-tumor-mri-classifier-CNN-with-Explainable-AI"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-1-dark.svg" />
+  <img alt="Brain Tumor MRI" src="./assets/project-1-light.svg"  />
+</picture></a></td>
+    <td width="50%"><a href="https://github.com/ehsanlabs/Object_Detection_Tracking"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-2-dark.svg" />
+  <img alt="Object Detection" src="./assets/project-2-light.svg"  />
+</picture></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/ehsanlabs/Music_Generation_Using_ML"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-3-dark.svg" />
+  <img alt="Music Generation" src="./assets/project-3-light.svg"  />
+</picture></a></td>
+    <td width="50%"><a href="https://github.com/ehsanlabs/portfolio"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/project-4-dark.svg" />
+  <img alt="Portfolio" src="./assets/project-4-light.svg"  />
+</picture></a></td>
+  </tr>
+</table>
+
+<a href="https://instagram.com/tech_ehsan_ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-1-dark.svg" />
+  <img alt="Instagram" src="./assets/link-1-light.svg"  />
+</picture></a>
+<a href="https://github.com/ehsanlabs"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-2-dark.svg" />
+  <img alt="GitHub" src="./assets/link-2-light.svg"  />
+</picture></a>
+<a href="https://www.linkedin.com/in/muhammad-ehsan-88b232340"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-3-dark.svg" />
+  <img alt="LinkedIn" src="./assets/link-3-light.svg"  />
+</picture></a>
+<a href="mailto:m.ehsan.contact@gmail.com"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-4-dark.svg" />
+  <img alt="Email" src="./assets/link-4-light.svg"  />
+</picture></a>
+<a href="https://youtube.com/@tech_ehsan_ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-5-dark.svg" />
+  <img alt="YouTube" src="./assets/link-5-light.svg"  />
+</picture></a>
+<a href="https://tiktok.com/@tech_ehsan_ai"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/link-6-dark.svg" />
+  <img alt="TikTok" src="./assets/link-6-light.svg"  />
+</picture></a>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <img alt="git push origin main — everything up-to-date" src="./assets/footer-light.svg"  />
+</picture>
