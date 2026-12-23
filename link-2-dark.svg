@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="112" height="44" viewBox="0 0 112 44" role="img" aria-label="GitHub">
+  <title>GitHub</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sq { shape-rendering: crispEdges; }
+    .anim { transform-box: fill-box; transform-origin: center; }
+    @keyframes reveal {
+      0%, 12% { opacity: 0; }
+      30%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes noise {
+      0%, 26% { opacity: 1; }
+      34%, 100% { opacity: 0; }
+    }
+    @keyframes fade {
+      0%, 8% { opacity: 0; }
+      20%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { transform: translateY(-32px); opacity: 0; }
+      12% { transform: translateY(0); opacity: 1; }
+      76% { transform: translateY(0); opacity: 1; }
+      90%, 100% { transform: translateY(10px); opacity: 0; }
+    }
+    @keyframes flip {
+      0%, 2% { transform: scaleX(0); opacity: 0; }
+      12% { transform: scaleX(1); opacity: 1; }
+      76% { transform: scaleX(1); opacity: 1; }
+      90%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes draw {
+      0%, 6% { stroke-dashoffset: 1; }
+      42%, 76% { stroke-dashoffset: 0; }
+      92%, 100% { stroke-dashoffset: 1; }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.35); }
+      14% { opacity: 1; transform: scale(1); }
+      76% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+    @keyframes dayin {
+      0%, 6% { opacity: 0; }
+      16%, 74% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 58% { transform: scale(1); }
+      66% { transform: scale(1.45); }
+      74%, 100% { transform: scale(1); }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      55%, 90% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes scan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .95; }
+      72% { transform: translateX(156px); opacity: .95; }
+      88%, 100% { transform: translateX(156px); opacity: 0; }
+    }
+    @keyframes yearScan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .32; }
+      76% { transform: translateX(var(--scan-distance)); opacity: .32; }
+      90%, 100% { transform: translateX(var(--scan-distance)); opacity: 0; }
+    }
+    .reveal { animation: reveal 16s linear infinite; }
+    .noise { animation: noise 16s linear infinite; }
+    .fade { animation: fade 16s linear infinite; }
+    .drop { animation: drop 16s ease infinite; }
+    .flip { animation: flip 16s ease infinite; }
+    .draw { animation: draw 16s linear infinite; }
+    .pop { animation: pop 16s ease infinite; }
+    .day { animation: dayin 16s linear infinite; }
+    .pulse { animation: dayin 16s linear infinite, pulse 16s ease infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .scan { animation: scan 16s ease-in-out infinite; }
+    .year-scan { transform-box: view-box; transform-origin: 0 0; animation: yearScan 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .noise, .fade, .drop, .flip, .draw, .pop, .day, .pulse, .blink, .scan, .year-scan {
+        animation: none !important;
+      }
+      .noise { opacity: 0 !important; }
+    }
+  </style>
+  <rect width="112" height="44" rx="16" fill="#07111f" stroke="#19334f" />
+  
+    <g class="flip anim">
+      <rect x="10" y="11" width="22" height="22" rx="6" fill="#f4f4f5" />
+      <g transform="translate(14 15)"><g transform="scale(0.5833333333333334)" fill="#161616"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></g></g>
+      <text x="40" y="27" fill="#eaf4ff" font-size="13">GitHub</text>
+    </g>
+  
+</svg>

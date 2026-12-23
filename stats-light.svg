@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="292" viewBox="0 0 860 292" role="img" aria-label="GitHub stats as towers of squares">
+  <title>GitHub stats as towers of squares</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sq { shape-rendering: crispEdges; }
+    .anim { transform-box: fill-box; transform-origin: center; }
+    @keyframes reveal {
+      0%, 12% { opacity: 0; }
+      30%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes noise {
+      0%, 26% { opacity: 1; }
+      34%, 100% { opacity: 0; }
+    }
+    @keyframes fade {
+      0%, 8% { opacity: 0; }
+      20%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { transform: translateY(-32px); opacity: 0; }
+      12% { transform: translateY(0); opacity: 1; }
+      76% { transform: translateY(0); opacity: 1; }
+      90%, 100% { transform: translateY(10px); opacity: 0; }
+    }
+    @keyframes flip {
+      0%, 2% { transform: scaleX(0); opacity: 0; }
+      12% { transform: scaleX(1); opacity: 1; }
+      76% { transform: scaleX(1); opacity: 1; }
+      90%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes draw {
+      0%, 6% { stroke-dashoffset: 1; }
+      42%, 76% { stroke-dashoffset: 0; }
+      92%, 100% { stroke-dashoffset: 1; }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.35); }
+      14% { opacity: 1; transform: scale(1); }
+      76% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+    @keyframes dayin {
+      0%, 6% { opacity: 0; }
+      16%, 74% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 58% { transform: scale(1); }
+      66% { transform: scale(1.45); }
+      74%, 100% { transform: scale(1); }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      55%, 90% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes scan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .95; }
+      72% { transform: translateX(156px); opacity: .95; }
+      88%, 100% { transform: translateX(156px); opacity: 0; }
+    }
+    @keyframes yearScan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .32; }
+      76% { transform: translateX(var(--scan-distance)); opacity: .32; }
+      90%, 100% { transform: translateX(var(--scan-distance)); opacity: 0; }
+    }
+    .reveal { animation: reveal 16s linear infinite; }
+    .noise { animation: noise 16s linear infinite; }
+    .fade { animation: fade 16s linear infinite; }
+    .drop { animation: drop 16s ease infinite; }
+    .flip { animation: flip 16s ease infinite; }
+    .draw { animation: draw 16s linear infinite; }
+    .pop { animation: pop 16s ease infinite; }
+    .day { animation: dayin 16s linear infinite; }
+    .pulse { animation: dayin 16s linear infinite, pulse 16s ease infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .scan { animation: scan 16s ease-in-out infinite; }
+    .year-scan { transform-box: view-box; transform-origin: 0 0; animation: yearScan 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .noise, .fade, .drop, .flip, .draw, .pop, .day, .pulse, .blink, .scan, .year-scan {
+        animation: none !important;
+      }
+      .noise { opacity: 0 !important; }
+    }
+  </style>
+  <rect width="860" height="292" rx="16" fill="#f7fbff" stroke="#d5e7f8" />
+  
+    <rect class="sq" x="24" y="22" width="8" height="8" rx="1.5" fill="#0879d1" />
+    <text x="40" y="30" fill="#57728d" font-size="13">stats    git shortlog -sn</text>
+  
+<text class="fade" x="105.2" y="78" fill="#a8c2dc" font-size="13" text-anchor="middle" style="animation-delay:0.00s">commits</text>
+<text class="fade" x="105.2" y="112" fill="#12263a" font-size="28" text-anchor="middle" style="animation-delay:0.00s">135</text>
+<rect x="69.2" y="248" width="72" height="2" rx="1" fill="#d9eafa" />
+<rect  x="97.20" y="228.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.20s" />
+<rect  x="97.20" y="208.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.28s" />
+<rect  x="97.20" y="188.00" width="16" height="16" rx="2.88" fill="#299cf0" class="sq drop anim" style="animation-delay:0.36s" />
+<rect  x="97.20" y="168.00" width="16" height="16" rx="2.88" fill="#299cf0" class="sq drop anim" style="animation-delay:0.44s" />
+<rect  x="97.20" y="148.00" width="16" height="16" rx="2.88" fill="#299cf0" class="sq drop anim" style="animation-delay:0.52s" />
+<rect  x="97.20" y="128.00" width="16" height="16" rx="2.88" fill="#0879d1" class="sq drop anim" style="animation-delay:0.60s" />
+<text class="fade" x="267.6" y="78" fill="#a8c2dc" font-size="13" text-anchor="middle" style="animation-delay:0.12s">prs</text>
+<text class="fade" x="267.6" y="112" fill="#12263a" font-size="28" text-anchor="middle" style="animation-delay:0.12s">2</text>
+<rect x="231.60000000000002" y="248" width="72" height="2" rx="1" fill="#d9eafa" />
+<rect  x="259.60" y="228.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.32s" />
+<text class="fade" x="430" y="78" fill="#a8c2dc" font-size="13" text-anchor="middle" style="animation-delay:0.24s">issues</text>
+<text class="fade" x="430" y="112" fill="#12263a" font-size="28" text-anchor="middle" style="animation-delay:0.24s">1</text>
+<rect x="394" y="248" width="72" height="2" rx="1" fill="#d9eafa" />
+<rect  x="422.00" y="228.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.44s" />
+<text class="fade" x="592.4000000000001" y="78" fill="#a8c2dc" font-size="13" text-anchor="middle" style="animation-delay:0.36s">stars</text>
+<text class="fade" x="592.4000000000001" y="112" fill="#12263a" font-size="28" text-anchor="middle" style="animation-delay:0.36s">2</text>
+<rect x="556.4000000000001" y="248" width="72" height="2" rx="1" fill="#d9eafa" />
+<rect  x="584.40" y="228.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.56s" />
+<text class="fade" x="754.8000000000001" y="78" fill="#a8c2dc" font-size="13" text-anchor="middle" style="animation-delay:0.48s">repos</text>
+<text class="fade" x="754.8000000000001" y="112" fill="#12263a" font-size="28" text-anchor="middle" style="animation-delay:0.48s">16</text>
+<rect x="718.8000000000001" y="248" width="72" height="2" rx="1" fill="#d9eafa" />
+<rect  x="746.80" y="228.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.68s" />
+<rect  x="746.80" y="208.00" width="16" height="16" rx="2.88" fill="#83c5f5" class="sq drop anim" style="animation-delay:0.76s" />
+<rect  x="746.80" y="188.00" width="16" height="16" rx="2.88" fill="#299cf0" class="sq drop anim" style="animation-delay:0.84s" />
+</svg>

@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="148" viewBox="0 0 410 148" role="img" aria-label="Portfolio">
+  <title>Portfolio</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sq { shape-rendering: crispEdges; }
+    .anim { transform-box: fill-box; transform-origin: center; }
+    @keyframes reveal {
+      0%, 12% { opacity: 0; }
+      30%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes noise {
+      0%, 26% { opacity: 1; }
+      34%, 100% { opacity: 0; }
+    }
+    @keyframes fade {
+      0%, 8% { opacity: 0; }
+      20%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { transform: translateY(-32px); opacity: 0; }
+      12% { transform: translateY(0); opacity: 1; }
+      76% { transform: translateY(0); opacity: 1; }
+      90%, 100% { transform: translateY(10px); opacity: 0; }
+    }
+    @keyframes flip {
+      0%, 2% { transform: scaleX(0); opacity: 0; }
+      12% { transform: scaleX(1); opacity: 1; }
+      76% { transform: scaleX(1); opacity: 1; }
+      90%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes draw {
+      0%, 6% { stroke-dashoffset: 1; }
+      42%, 76% { stroke-dashoffset: 0; }
+      92%, 100% { stroke-dashoffset: 1; }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.35); }
+      14% { opacity: 1; transform: scale(1); }
+      76% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+    @keyframes dayin {
+      0%, 6% { opacity: 0; }
+      16%, 74% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 58% { transform: scale(1); }
+      66% { transform: scale(1.45); }
+      74%, 100% { transform: scale(1); }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      55%, 90% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes scan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .95; }
+      72% { transform: translateX(156px); opacity: .95; }
+      88%, 100% { transform: translateX(156px); opacity: 0; }
+    }
+    @keyframes yearScan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .32; }
+      76% { transform: translateX(var(--scan-distance)); opacity: .32; }
+      90%, 100% { transform: translateX(var(--scan-distance)); opacity: 0; }
+    }
+    .reveal { animation: reveal 16s linear infinite; }
+    .noise { animation: noise 16s linear infinite; }
+    .fade { animation: fade 16s linear infinite; }
+    .drop { animation: drop 16s ease infinite; }
+    .flip { animation: flip 16s ease infinite; }
+    .draw { animation: draw 16s linear infinite; }
+    .pop { animation: pop 16s ease infinite; }
+    .day { animation: dayin 16s linear infinite; }
+    .pulse { animation: dayin 16s linear infinite, pulse 16s ease infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .scan { animation: scan 16s ease-in-out infinite; }
+    .year-scan { transform-box: view-box; transform-origin: 0 0; animation: yearScan 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .noise, .fade, .drop, .flip, .draw, .pop, .day, .pulse, .blink, .scan, .year-scan {
+        animation: none !important;
+      }
+      .noise { opacity: 0 !important; }
+    }
+  </style>
+  <rect width="410" height="148" rx="16" fill="#f7fbff" stroke="#d5e7f8" />
+  <rect  x="18.00" y="18.00" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.68s" />
+<rect  x="28.20" y="18.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.68s" />
+<rect  x="38.40" y="18.00" width="8" height="8" rx="1.44" fill="#c8e4fb" class="sq pop anim" style="animation-delay:0.19s" />
+<rect  x="48.60" y="18.00" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.03s" />
+<rect  x="58.80" y="18.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.00s" />
+<rect  x="69.00" y="18.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.70s" />
+<rect  x="79.20" y="18.00" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.55s" />
+<rect  x="89.40" y="18.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.27s" />
+<rect  x="18.00" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.48s" />
+<rect  x="28.20" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.49s" />
+<rect  x="38.40" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.13s" />
+<rect  x="48.60" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.53s" />
+<rect  x="58.80" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.02s" />
+<rect  x="69.00" y="28.20" width="8" height="8" rx="1.44" fill="#0879d1" class="sq pop anim" style="animation-delay:0.62s" />
+<rect  x="79.20" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.37s" />
+<rect  x="89.40" y="28.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.54s" />
+<rect  x="18.00" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.46s" />
+<rect  x="28.20" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.68s" />
+<rect  x="38.40" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.34s" />
+<rect  x="48.60" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.30s" />
+<rect  x="58.80" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.55s" />
+<rect  x="69.00" y="38.40" width="8" height="8" rx="1.44" fill="#c8e4fb" class="sq pop anim" style="animation-delay:0.38s" />
+<rect  x="79.20" y="38.40" width="8" height="8" rx="1.44" fill="#c8e4fb" class="sq pop anim" style="animation-delay:0.46s" />
+<rect  x="89.40" y="38.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.43s" />
+<rect  x="18.00" y="48.60" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.29s" />
+<rect  x="28.20" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.66s" />
+<rect  x="38.40" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.22s" />
+<rect  x="48.60" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.35s" />
+<rect  x="58.80" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.44s" />
+<rect  x="69.00" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.60s" />
+<rect  x="79.20" y="48.60" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.52s" />
+<rect  x="89.40" y="48.60" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.40s" />
+<rect  x="18.00" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.37s" />
+<rect  x="28.20" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.49s" />
+<rect  x="38.40" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.21s" />
+<rect  x="48.60" y="58.80" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.18s" />
+<rect  x="58.80" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.28s" />
+<rect  x="69.00" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.59s" />
+<rect  x="79.20" y="58.80" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.57s" />
+<rect  x="89.40" y="58.80" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.51s" />
+<rect  x="18.00" y="69.00" width="8" height="8" rx="1.44" fill="#0879d1" class="sq pop anim" style="animation-delay:0.33s" />
+<rect  x="28.20" y="69.00" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.18s" />
+<rect  x="38.40" y="69.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.64s" />
+<rect  x="48.60" y="69.00" width="8" height="8" rx="1.44" fill="#0879d1" class="sq pop anim" style="animation-delay:0.18s" />
+<rect  x="58.80" y="69.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.48s" />
+<rect  x="69.00" y="69.00" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.65s" />
+<rect  x="79.20" y="69.00" width="8" height="8" rx="1.44" fill="#c8e4fb" class="sq pop anim" style="animation-delay:0.23s" />
+<rect  x="89.40" y="69.00" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.02s" />
+<rect  x="18.00" y="79.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.47s" />
+<rect  x="28.20" y="79.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.36s" />
+<rect  x="38.40" y="79.20" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.12s" />
+<rect  x="48.60" y="79.20" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.38s" />
+<rect  x="58.80" y="79.20" width="8" height="8" rx="1.44" fill="#0879d1" class="sq pop anim" style="animation-delay:0.18s" />
+<rect  x="69.00" y="79.20" width="8" height="8" rx="1.44" fill="#0879d1" class="sq pop anim" style="animation-delay:0.38s" />
+<rect  x="79.20" y="79.20" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.29s" />
+<rect  x="89.40" y="79.20" width="8" height="8" rx="1.44" fill="#c8e4fb" class="sq pop anim" style="animation-delay:0.25s" />
+<rect  x="18.00" y="89.40" width="8" height="8" rx="1.44" fill="#299cf0" class="sq pop anim" style="animation-delay:0.01s" />
+<rect  x="28.20" y="89.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.37s" />
+<rect  x="38.40" y="89.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.49s" />
+<rect  x="48.60" y="89.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.39s" />
+<rect  x="58.80" y="89.40" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.17s" />
+<rect  x="69.00" y="89.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.27s" />
+<rect  x="79.20" y="89.40" width="8" height="8" rx="1.44" fill="#e8f3fc" class="sq pop anim" style="animation-delay:0.28s" />
+<rect  x="89.40" y="89.40" width="8" height="8" rx="1.44" fill="#83c5f5" class="sq pop anim" style="animation-delay:0.17s" />
+<text class="fade" x="122" y="48" fill="#12263a" font-size="18">Portfolio</text>
+<text class="fade" x="122" y="74" fill="#57728d" font-size="12.5" style="animation-delay:.15s">Personal site, built with TypeScript and deployed on Vercel</text>
+<rect  x="122.00" y="96.00" width="9" height="9" rx="1.6199999999999999" fill="#0879d1" class="sq fade" style="animation-delay:.3s" />
+<text class="fade" x="138" y="105" fill="#57728d" font-size="12" style="animation-delay:.3s">TypeScript   ★ 0</text>
+</svg>

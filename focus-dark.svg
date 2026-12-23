@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="224" viewBox="0 0 860 224" role="img" aria-label="Currently building: AI, deep learning and Python automation">
+  <title>Currently building: AI, deep learning and Python automation</title>
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; }
+    .sq { shape-rendering: crispEdges; }
+    .anim { transform-box: fill-box; transform-origin: center; }
+    @keyframes reveal {
+      0%, 12% { opacity: 0; }
+      30%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes noise {
+      0%, 26% { opacity: 1; }
+      34%, 100% { opacity: 0; }
+    }
+    @keyframes fade {
+      0%, 8% { opacity: 0; }
+      20%, 76% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes drop {
+      0% { transform: translateY(-32px); opacity: 0; }
+      12% { transform: translateY(0); opacity: 1; }
+      76% { transform: translateY(0); opacity: 1; }
+      90%, 100% { transform: translateY(10px); opacity: 0; }
+    }
+    @keyframes flip {
+      0%, 2% { transform: scaleX(0); opacity: 0; }
+      12% { transform: scaleX(1); opacity: 1; }
+      76% { transform: scaleX(1); opacity: 1; }
+      90%, 100% { transform: scaleX(0); opacity: 0; }
+    }
+    @keyframes draw {
+      0%, 6% { stroke-dashoffset: 1; }
+      42%, 76% { stroke-dashoffset: 0; }
+      92%, 100% { stroke-dashoffset: 1; }
+    }
+    @keyframes pop {
+      0% { opacity: 0; transform: scale(0.35); }
+      14% { opacity: 1; transform: scale(1); }
+      76% { opacity: 1; transform: scale(1); }
+      90%, 100% { opacity: 0; transform: scale(0.5); }
+    }
+    @keyframes dayin {
+      0%, 6% { opacity: 0; }
+      16%, 74% { opacity: 1; }
+      90%, 100% { opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 58% { transform: scale(1); }
+      66% { transform: scale(1.45); }
+      74%, 100% { transform: scale(1); }
+    }
+    @keyframes blink {
+      0%, 45% { opacity: 1; }
+      55%, 90% { opacity: 0; }
+      100% { opacity: 1; }
+    }
+    @keyframes scan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .95; }
+      72% { transform: translateX(156px); opacity: .95; }
+      88%, 100% { transform: translateX(156px); opacity: 0; }
+    }
+    @keyframes yearScan {
+      0%, 8% { transform: translateX(0); opacity: 0; }
+      18% { opacity: .32; }
+      76% { transform: translateX(var(--scan-distance)); opacity: .32; }
+      90%, 100% { transform: translateX(var(--scan-distance)); opacity: 0; }
+    }
+    .reveal { animation: reveal 16s linear infinite; }
+    .noise { animation: noise 16s linear infinite; }
+    .fade { animation: fade 16s linear infinite; }
+    .drop { animation: drop 16s ease infinite; }
+    .flip { animation: flip 16s ease infinite; }
+    .draw { animation: draw 16s linear infinite; }
+    .pop { animation: pop 16s ease infinite; }
+    .day { animation: dayin 16s linear infinite; }
+    .pulse { animation: dayin 16s linear infinite, pulse 16s ease infinite; }
+    .blink { animation: blink 1.15s steps(1) infinite; }
+    .scan { animation: scan 16s ease-in-out infinite; }
+    .year-scan { transform-box: view-box; transform-origin: 0 0; animation: yearScan 16s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal, .noise, .fade, .drop, .flip, .draw, .pop, .day, .pulse, .blink, .scan, .year-scan {
+        animation: none !important;
+      }
+      .noise { opacity: 0 !important; }
+    }
+  </style>
+  <rect width="860" height="224" rx="16" fill="#07111f" stroke="#19334f" />
+  
+    <rect class="sq" x="24" y="22" width="8" height="8" rx="1.5" fill="#168cff" />
+    <text x="40" y="30" fill="#91abc7" font-size="13">currently building    /    focus.log</text>
+  
+<rect x="730" y="12" width="104" height="22" rx="11" fill="#10243a" stroke="#19334f"/><circle class="pulse" cx="747" cy="23" r="3.5" fill="#168cff"/><text x="759" y="27" fill="#72c2ff" font-size="11">ACTIVE</text>
+<path d="M 28 65 H 832" stroke="#29445f" stroke-width="1"/><path class="draw" d="M 38 76 H 822" pathLength="1" fill="none" stroke="#168cff" stroke-width="1.5" stroke-dasharray="1"/>
+
+      <rect x="26" y="92" width="252" height="96" rx="12" fill="#10243a" stroke="#29445f" stroke-width="1" />
+      <rect class="sq pop anim" x="42" y="108" width="25" height="25" rx="6" fill="#168cff" style="animation-delay:0.45s" />
+      <text x="54.5" y="125" text-anchor="middle" fill="#07111f" font-size="10" font-weight="700" class="fade" style="animation-delay:0.45s">01</text>
+      <text x="80" y="121" fill="#eaf4ff" font-size="14" font-weight="700" class="fade" style="animation-delay:0.45s">AI + machine learning</text>
+      <text x="42" y="158" fill="#91abc7" font-size="12" class="fade" style="animation-delay:0.57s">Building practical projects</text>
+      <rect x="42" y="171" width="218" height="3" rx="1.5" fill="#29445f" />
+      <rect class="scan" x="42" y="170" width="62" height="5" rx="2.5" fill="#72c2ff" style="animation-delay:0.45s" />
+    
+
+      <rect x="296" y="92" width="252" height="96" rx="12" fill="#10243a" stroke="#29445f" stroke-width="1" />
+      <rect class="sq pop anim" x="312" y="108" width="25" height="25" rx="6" fill="#168cff" style="animation-delay:0.79s" />
+      <text x="324.5" y="125" text-anchor="middle" fill="#07111f" font-size="10" font-weight="700" class="fade" style="animation-delay:0.79s">02</text>
+      <text x="350" y="121" fill="#eaf4ff" font-size="14" font-weight="700" class="fade" style="animation-delay:0.79s">Deep learning</text>
+      <text x="312" y="158" fill="#91abc7" font-size="12" class="fade" style="animation-delay:0.91s">Exploring advanced models</text>
+      <rect x="312" y="171" width="218" height="3" rx="1.5" fill="#29445f" />
+      <rect class="scan" x="312" y="170" width="62" height="5" rx="2.5" fill="#72c2ff" style="animation-delay:0.79s" />
+    
+
+      <rect x="566" y="92" width="252" height="96" rx="12" fill="#10243a" stroke="#29445f" stroke-width="1" />
+      <rect class="sq pop anim" x="582" y="108" width="25" height="25" rx="6" fill="#168cff" style="animation-delay:1.13s" />
+      <text x="594.5" y="125" text-anchor="middle" fill="#07111f" font-size="10" font-weight="700" class="fade" style="animation-delay:1.13s">03</text>
+      <text x="620" y="121" fill="#eaf4ff" font-size="14" font-weight="700" class="fade" style="animation-delay:1.13s">Python + automation</text>
+      <text x="582" y="158" fill="#91abc7" font-size="12" class="fade" style="animation-delay:1.25s">Open to collaborate</text>
+      <rect x="582" y="171" width="218" height="3" rx="1.5" fill="#29445f" />
+      <rect class="scan" x="582" y="170" width="62" height="5" rx="2.5" fill="#72c2ff" style="animation-delay:1.13s" />
+    
+</svg>
